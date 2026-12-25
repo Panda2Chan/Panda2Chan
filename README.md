@@ -25,6 +25,30 @@
 
 ## 当前项目
 
+### FileX
+
+<p>
+  <img src="https://raw.githubusercontent.com/Panda2Chan/filex/main/docs/assets/filex-mark.svg" alt="FileX 图标" width="56" align="left" />
+  <a href="https://github.com/Panda2Chan/filex"><strong>FileX</strong></a> 是一款现代、轻量、极速的本地文件搜索、应用关键文件解剖与磁盘空间透视工具。
+</p>
+
+它面向 Windows / macOS 重度效率场景，将 Everything 级索引检索、Spotlight / Raycast 风格全键盘悬浮窗、WizTree 级文件夹体积与 Treemap 可视化，以及软件安装/卸载残留清理融进一个约 8 MB 的原生桌面应用。
+
+项目重点关注：
+
+- 现代、克制的深色悬浮面板与多屏鼠标跟随唤起
+- Windows NTFS `$MFT` 零 syscall 体积扫描与 USN 实时增量监听
+- 全键盘操作流、Frecency 智能学习排序与图片/代码实时预览
+- 一键定位应用主启动 `.exe`、卸载程序、注册表键与残留缓存目录
+- 交互式 Squarified Treemap、缓存黑洞快筛与 SHA-256 重复大文件检测
+- 后台静默常驻（Windows 免 UAC 服务模式 + macOS 纯色菜单栏）
+
+技术栈包括 Rust、Tauri 2.0、React、TypeScript、Tailwind CSS 和 Windows API。
+
+源码：[github.com/Panda2Chan/filex](https://github.com/Panda2Chan/filex)
+
+下载：[GitHub Releases](https://github.com/Panda2Chan/filex/releases)
+
 ### Easy ADB
 
 <p>
