@@ -45,6 +45,8 @@
 
 技术栈包括 Rust、Tauri 2.0、React、TypeScript、Tailwind CSS 和 Windows API。
 
+官网：[filex.panchan.top](https://filex.panchan.top/)
+
 源码：[github.com/Panda2Chan/filex](https://github.com/Panda2Chan/filex)
 
 下载：[GitHub Releases](https://github.com/Panda2Chan/filex/releases)
